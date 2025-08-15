@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage Layout - Learn Flexbox by Building</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="tutorial-container">
+        
+        <!-- Navigation Lesson -->
+        <section class="lesson-section">
+            <div class="lesson-box">
+                <h2>🧭 Lesson 3: Professional Navigation with justify-content</h2>
+                
+                <p>Welcome to homepage creation! Now we'll build a professional navigation bar that you see on real websites everywhere.</p>
+                
+                <div class="concept-intro">
+                    <h3>Meet <code>justify-content</code> 🎯</h3>
+                    <p>This property controls how items are spaced along the <strong>main axis</strong>. It's like choosing how to arrange books on a shelf - bunched together, spread apart, or perfectly spaced!</p>
+                </div>
+
+                <!-- Create New HTML File -->
+                <div class="code-example">
+                    <h4>Create a new file: homepage.html</h4>
+                    <div class="code-block">
+                        <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;My Homepage&lt;/title&gt;
+    &lt;link rel="stylesheet" href="homepage.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="page-container"&gt;
+        &lt;!-- Professional Navigation --&gt;
+        &lt;nav class="main-nav"&gt;
+            &lt;div class="logo"&gt;🏠 My Website&lt;/div&gt;
+            &lt;ul class="nav-links"&gt;
+                &lt;li&gt;&lt;a href="#home"&gt;Home&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#about"&gt;About&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#blog"&gt;Blog&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#contact"&gt;Contact&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/nav&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                    </div>
+                </div>
+
+                <!-- Complete CSS for Navigation -->
+                <div class="code-example">
+                    <h4>Create homepage.css with complete navigation styling:</h4>
+                    <div class="code-block">
+                        <pre>/* Complete CSS Reset and Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: #f8f9fa;
+}
+
+.page-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Professional Navigation Bar */
+.main-nav {
+    display: flex;
+    justify-content: space-between; /* Logo left, links right! */
+    align-items: center; /* Perfect vertical centering */
+    background: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.logo {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #3498db;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px; /* Perfect spacing between links */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #2c3e50;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+    background: #3498db;
+    color: white;
+}</pre>
+                    </div>
+                </div>
+
+                <!-- Try It Section -->
+                <div class="try-it-section">
+                    <h3>🛠 Now You Try!</h3>
+                    <p><strong>Create your professional navigation:</strong></p>
+                    
+                    <div class="try-it-area">
+                        <div class="try-it-instructions">
+                            <h4>Step 1: Create the files</h4>
+                            <p>1. Create a new HTML file called "homepage.html"</p>
+                            <p>2. Create a new CSS file called "homepage.css"</p>
+                            <p>3. Copy the HTML and CSS code from above</p>
+                            
+                            <h4>Step 2: Test different justify-content values</h4>
+                            <p>In your .main-nav CSS, try changing <code>justify-content</code> to:</p>
+                            <ul style="background: rgba(255,255,255,0.1); padding: 15px; border-radius: 8px; margin: 10px 0;">
+                                <li><code>flex-start</code> - Logo and links bunch to the left</li>
+                                <li><code>flex-end</code> - Everything moves to the right</li>
+                                <li><code>center</code> - Everything centers together</li>
+                                <li><code>space-between</code> - Perfect! Logo left, links right</li>
+                                <li><code>space-around</code> - Extra space around each item</li>
+                            </ul>
+                            
+                            <h4>Step 3: Save and view</h4>
+                            <p>Save your files and open homepage.html in your browser!</p>
+                            <p><strong>🎉 You've created your first professional navigation!</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Actual Navigation (This is the example!) -->
+        <nav class="main-nav">
+            <div class="logo" style="font-weight: bold; color: #3498db; font-size: 1.2em;">🏠 My Website</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Tutorial</a></li>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Layout Lesson -->
+        <section class="lesson-section">
+            <div class="lesson-box">
+                <h2>📐 Lesson 4: Two-Column Layout with Flex Ratios</h2>
+                
+                <div class="concept-intro">
+                    <h3>The <code>flex</code> Property - Making Elements Flexible! 🌟</h3>
+                    <p>The <code>flex</code> property controls how much space each item takes. Think of it like dividing a pizza - <code>flex: 2</code> gets 2 slices, <code>flex: 1</code> gets 1 slice!</p>
+                </div>
+
+                <!-- Visual Demo -->
+                <div class="visual-result">
+                    <h4>Main Content vs Sidebar Layout:</h4>
+                    <div style="display: flex; gap: 10px; background: #f8f9fa; padding: 15px; border-radius: 8px;">
+                        <div style="flex: 2; background: #3498db; color: white; padding: 20px; text-align: center; border-radius: 5px;">
+                            Main Content (flex: 2)<br/>Gets 2/3 of the space
+                        </div>
+                        <div style="flex: 1; background: #e74c3c; color: white; padding: 20px; text-align: center; border-radius: 5px;">
+                            Sidebar (flex: 1)<br/>Gets 1/3 of the space
+                        </div>
+                    </div>
+                    <p class="result-explanation">🎉 The main content gets twice as much space as the sidebar!</p>
+                </div>
+
+                <!-- Add to HTML -->
+                <div class="code-example">
+                    <h4>Add this content section to your homepage.html (after the nav):</h4>
+                    <div class="code-block">
+                        <pre>        &lt;!-- Two-Column Layout --&gt;
+        &lt;div class="main-layout"&gt;
+            &lt;main class="main-content"&gt;
+                &lt;h1&gt;🎉 Welcome to My Homepage!&lt;/h1&gt;
+                &lt;p&gt;This is my main content area built with Flexbox! Everything you see on this page uses the flex layout techniques.&lt;/p&gt;
+                
+                &lt;h2&gt;What I've Learned:&lt;/h2&gt;
+                &lt;ul&gt;
+                    &lt;li&gt;✅ Navigation with &lt;code&gt;justify-content: space-between&lt;/code&gt;&lt;/li&gt;
+                    &lt;li&gt;✅ Two-column layout with &lt;code&gt;flex: 2&lt;/code&gt; and &lt;code&gt;flex: 1&lt;/code&gt;&lt;/li&gt;
+                    &lt;li&gt;✅ Perfect alignment with &lt;code&gt;align-items: center&lt;/code&gt;&lt;/li&gt;
+                &lt;/ul&gt;
+                
+                &lt;p&gt;This layout automatically adjusts to any screen size and looks professional on desktop, tablet, and mobile!&lt;/p&gt;
+            &lt;/main&gt;
+            
+            &lt;aside class="sidebar"&gt;
+                &lt;h3&gt;📚 Quick Reference&lt;/h3&gt;
+                &lt;div class="sidebar-card"&gt;
+                    &lt;h4&gt;Flexbox Properties&lt;/h4&gt;
+                    &lt;ul&gt;
+                        &lt;li&gt;&lt;code&gt;display: flex&lt;/code&gt;&lt;/li&gt;
+                        &lt;li&gt;&lt;code&gt;justify-content&lt;/code&gt;&lt;/li&gt;
+                        &lt;li&gt;&lt;code&gt;align-items&lt;/code&gt;&lt;/li&gt;
+                        &lt;li&gt;&lt;code&gt;flex: 1, 2, 3...&lt;/code&gt;&lt;/li&gt;
+                    &lt;/ul&gt;
+                &lt;/div&gt;
+                
+                &lt;div class="sidebar-card"&gt;
+                    &lt;h4&gt;🎯 Next Steps&lt;/h4&gt;
+                    &lt;p&gt;Ready to build a blog page with responsive card layouts!&lt;/p&gt;
+                &lt;/div&gt;
+            &lt;/aside&gt;
+        &lt;/div&gt;</pre>
+                    </div>
+                </div>
+
+                <!-- Add to CSS -->
+                <div class="code-example">
+                    <h4>Add this layout CSS to your homepage.css:</h4>
+                    <div class="code-block">
+                        <pre>/* Two-Column Layout */
+.main-layout {
+    display: flex;
+    gap: 20px; /* Space between main and sidebar */
+    margin-top: 20px;
+}
+
+.main-content {
+    flex: 2; /* Takes 2/3 of available space */
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.main-content h1 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.main-content h2 {
+    color: #34495e;
+    margin: 25px 0 15px 0;
+    font-size: 1.3em;
+}
+
+.main-content ul {
+    margin: 15px 0 15px 25px;
+}
+
+.main-content li {
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+.main-content code {
+    background: #f1f2f6;
+    color: #e74c3c;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 0.9em;
+}
+
+.sidebar {
+    flex: 1; /* Takes 1/3 of available space */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sidebar h3 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.sidebar-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-card h4 {
+    color: #34495e;
+    margin-bottom: 15px;
+    font-size: 1.1em;
+}
+
+.sidebar-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar-card li {
+    margin-bottom: 8px;
+    padding: 5px 0;
+    border-bottom: 1px solid #f1f2f6;
+}
+
+.sidebar-card code {
+    background: #f1f2f6;
+    color: #e74c3c;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 0.85em;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main-layout {
+        flex-direction: column;
+    }
+    
+    .main-nav {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    .nav-links {
+        justify-content: center;
+    }
+}</pre>
+                    </div>
+                </div>
+
+                <!-- Complete File So Far -->
+                <div class="code-example">
+                    <h4>🔍 Your Complete homepage.html File:</h4>
+                    <div class="code-block">
+                        <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;My Homepage&lt;/title&gt;
+    &lt;link rel="stylesheet" href="homepage.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="page-container"&gt;
+        &lt;nav class="main-nav"&gt;
+            &lt;div class="logo"&gt;🏠 My Website&lt;/div&gt;
+            &lt;ul class="nav-links"&gt;
+                &lt;li&gt;&lt;a href="#home"&gt;Home&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#about"&gt;About&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#blog"&gt;Blog&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#contact"&gt;Contact&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/nav&gt;
+        
+        &lt;div class="main-layout"&gt;
+            &lt;main class="main-content"&gt;
+                &lt;h1&gt;🎉 Welcome to My Homepage!&lt;/h1&gt;
+                &lt;p&gt;This is my main content area built with Flexbox! Everything you see on this page uses flex layout techniques.&lt;/p&gt;
+                
+                &lt;h2&gt;What I've Learned:&lt;/h2&gt;
+                &lt;ul&gt;
+                    &lt;li&gt;✅ Navigation with &lt;code&gt;justify-content: space-between&lt;/code&gt;&lt;/li&gt;
+                    &lt;li&gt;✅ Two-column layout with &lt;code&gt;flex: 2&lt;/code&gt; and &lt;code&gt;flex: 1&lt;/code&gt;&lt;/li&gt;
+                    &lt;li&gt;✅ Perfect alignment with &lt;code&gt;align-items: center&lt;/code&gt;&lt;/li&gt;
+                &lt;/ul&gt;
+                
+                &lt;p&gt;This layout automatically adjusts to any screen size!&lt;/p&gt;
+            &lt;/main&gt;
+            
+            &lt;aside class="sidebar"&gt;
+                &lt;h3&gt;📚 Quick Reference&lt;/h3&gt;
+                &lt;div class="sidebar-card"&gt;
+                    &lt;h4&gt;Flexbox Properties&lt;/h4&gt;
+                    &lt;ul&gt;
+                        &lt;li&gt;&lt;code&gt;display: flex&lt;/code&gt;&lt;/li&gt;
+                        &lt;li&gt;&lt;code&gt;justify-content&lt;/code&gt;&lt;/li&gt;
+                        &lt;li&gt;&lt;code&gt;align-items&lt;/code&gt;&lt;/li&gt;
+                        &lt;li&gt;&lt;code&gt;flex: 1, 2, 3...&lt;/code&gt;&lt;/li&gt;
+                    &lt;/ul&gt;
+                &lt;/div&gt;
+                
+                &lt;div class="sidebar-card"&gt;
+                    &lt;h4&gt;🎯 Next Steps&lt;/h4&gt;
+                    &lt;p&gt;Ready to build a blog page with responsive card layouts!&lt;/p&gt;
+                &lt;/div&gt;
+            &lt;/aside&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                    </div>
+                </div>
+
+                <!-- Try It Section -->
+                <div class="try-it-section">
+                    <h3>🛠 Now You Try!</h3>
+                    <p><strong>Build your complete two-column homepage:</strong></p>
+                    
+                    <div class="try-it-area">
+                        <div class="try-it-instructions">
+                            <h4>Step 1: Add the HTML content</h4>
+                            <p>Copy the main-layout HTML and add it to your homepage.html file</p>
+                            
+                            <h4>Step 2: Add the CSS layout styles</h4>
+                            <p>Copy all the layout CSS and add it to your homepage.css file</p>
+                            
+                            <h4>Step 3: Experiment with flex ratios</h4>
+                            <p>Try changing the flex values in your CSS:</p>
+                            <ul style="background: rgba(255,255,255,0.1); padding: 15px; border-radius: 8px; margin: 10px 0;">
+                                <li><code>flex: 1</code> for both (equal width columns)</li>
+                                <li><code>flex: 3</code> for main, <code>flex: 1</code> for sidebar (75/25 split)</li>
+                                <li><code>flex: 1</code> for main, <code>flex: 2</code> for sidebar (sidebar becomes bigger!)</li>
+                            </ul>
+                            
+                            <h4>Step 4: Test on mobile</h4>
+                            <p>Make your browser window narrow - see how it automatically becomes a single column!</p>
+                            
+                            <p><strong>🎉 You now have a professional homepage layout that works on any device!</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Actual Main Layout (This is the example!) -->
+        <div class="main-layout">
+            <main class="main-content">
+                <h1>🎉 Welcome to Your Flexbox-Built Homepage!</h1>
+                
+                <p>Congratulations! You're looking at a real homepage built entirely with Flexbox. Every element on this page uses the concepts you've been learning.</p>
+                
+                <h2>What You've Learned So Far:</h2>
+                <ul style="margin: 20px 0; line-height: 2;">
+                    <li>✅ <code>display: flex</code> - The magic that starts it all</li>
+                    <li>✅ <code>flex-direction</code> - Controlling the main axis</li>
+                    <li>✅ <code>justify-content</code> - Spacing items along the main axis</li>
+                    <li>✅ <code>align-items</code> - Aligning items on the cross axis</li>
+                    <li>✅ <code>flex</code> - Making elements flexible and proportional</li>
+                    <li>✅ <code>gap</code> - Adding space between flex items</li>
+                </ul>
+
+                <div style="background: #f8f9fa; padding: 20px; border-radius: 8px; margin: 20px 0;">
+                    <h3>🔍 Inspect This Page!</h3>
+                    <p>Use your browser's developer tools (F12) to inspect elements on this page. You'll see all the Flexbox properties in action!</p>
+                </div>
+
+                <h2>Coming Up Next:</h2>
+                <p>In the next lesson, we'll build a blog page with card layouts using <code>flex-wrap</code> to make responsive designs that automatically adjust to screen size!</p>
+            </main>
+
+            <aside class="sidebar">
+                <h3>📚 Quick Reference</h3>
+                
+                <div style="background: #e8f4fd; padding: 15px; border-radius: 8px; margin: 15px 0;">
+                    <h4>Flexbox Cheat Sheet</h4>
+                    <ul style="font-size: 0.9em; line-height: 1.8;">
+                        <li><code>display: flex</code></li>
+                        <li><code>flex-direction: row | column</code></li>
+                        <li><code>justify-content: flex-start | center | space-between</code></li>
+                        <li><code>align-items: stretch | center | flex-start</code></li>
+                        <li><code>flex: 1 | 2 | 3...</code></li>
+                        <li><code>gap: 20px</code></li>
+                    </ul>
+                </div>
+
+                <h4>🎯 Today's Challenge</h4>
+                <p style="font-size: 0.9em; background: #fff3cd; padding: 15px; border-radius: 8px;">
+                    Create a simple header with your name on the left and social media links on the right using <code>justify-content: space-between</code>!
+                </p>
+
+                <h4>🔗 Useful Resources</h4>
+                <ul style="font-size: 0.9em; line-height: 2;">
+                    <li><a href="#" style="color: #3498db;">MDN Flexbox Guide</a></li>
+                    <li><a href="#" style="color: #3498db;">Flexbox Froggy Game</a></li>
+                    <li><a href="#" style="color: #3498db;">CSS Tricks Guide</a></li>
+                </ul>
+            </aside>
+        </div>
+
+        <!-- Alignment Lesson -->
+        <section class="lesson-section">
+            <div class="lesson-box">
+                <h2>🎯 Lesson 5: Perfect Centering with align-items</h2>
+                
+                <div class="concept-intro">
+                    <h3>Cross Axis Alignment with <code>align-items</code> 📏</h3>
+                    <p>While <code>justify-content</code> works along the main axis, <code>align-items</code> works on the <strong>cross axis</strong> (perpendicular to the main axis).</p>
+                </div>
+
+                <!-- Visual Demo -->
+                <div class="visual-result">
+                    <h4>Different align-items Values:</h4>
+                    
+                    <div style="margin: 15px 0;">
+                        <p><strong>align-items: center</strong> (Perfect centering!):</p>
+                        <div style="display: flex; align-items: center; height: 100px; background: #f8f9fa; padding: 15px; border-radius: 8px; gap: 10px;">
+                            <div style="background: #3498db; color: white; padding: 10px; border-radius: 4px;">Item 1</div>
+                            <div style="background: #e74c3c; color: white; padding: 20px; border-radius: 4px;">Item 2 (taller)</div>
+                            <div style="background: #f39c12; color: white; padding: 15px; border-radius: 4px;">Item 3</div>
+                        </div>
+                    </div>
+
+                    <div style="margin: 15px 0;">
+                        <p><strong>align-items: flex-start</strong> (Top aligned):</p>
+                        <div style="display: flex; align-items: flex-start; height: 100px; background: #f8f9fa; padding: 15px; border-radius: 8px; gap: 10px;">
+                            <div style="background: #3498db; color: white; padding: 10px; border-radius: 4px;">Item 1</div>
+                            <div style="background: #e74c3c; color: white; padding: 20px; border-radius: 4px;">Item 2 (taller)</div>
+                            <div style="background: #f39c12; color: white; padding: 15px; border-radius: 4px;">Item 3</div>
+                        </div>
+                    </div>
+
+                    <div style="margin: 15px 0;">
+                        <p><strong>align-items: stretch</strong> (All same height):</p>
+                        <div style="display: flex; align-items: stretch; height: 100px; background: #f8f9fa; padding: 15px; border-radius: 8px; gap: 10px;">
+                            <div style="background: #3498db; color: white; padding: 10px; border-radius: 4px;">Item 1</div>
+                            <div style="background: #e74c3c; color: white; padding: 10px; border-radius: 4px;">Item 2</div>
+                            <div style="background: #f39c12; color: white; padding: 10px; border-radius: 4px;">Item 3</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Try It Section -->
+                <div class="try-it-section">
+                    <h3>🛠 Now You Try!</h3>
+                    <p>Perfect centering is a classic web development challenge. Try creating a "hero section" that centers content both horizontally and vertically:</p>
+                    <ol>
+                        <li>Create a container with <code>height: 300px</code></li>
+                        <li>Use <code>display: flex</code></li>
+                        <li>Add <code>justify-content: center</code> (horizontal centering)</li>
+                        <li>Add <code>align-items: center</code> (vertical centering)</li>
+                    </ol>
+                    <p><strong>Result:</strong> Perfect centering with just 4 CSS properties!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Navigation to Next Page -->
+        <section class="lesson-section">
+            <div class="lesson-box navigation-box">
+                <h2>🚀 Ready for Responsive Cards?</h2>
+                <p>Excellent work! You've mastered navigation, layout sections, and alignment. Now let's build a blog page with responsive card layouts using <code>flex-wrap</code>!</p>
+                
+                <div class="next-lesson-nav">
+                    <a href="blog.html" class="next-button">Build the Blog Page →</a>
+                </div>
+
+                <div class="progress-indicator">
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 60%;"></div>
+                    </div>
+                    <p>Progress: 60% Complete</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="tutorial-footer">
+            <p>💡 Everything on this page uses Flexbox! Notice how the navigation spreads out, the main content takes more space than the sidebar, and items are perfectly aligned.</p>
+        </footer>
+    </div>
+</body>
+</html>

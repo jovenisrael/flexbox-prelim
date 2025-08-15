@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn Flexbox by Building - Interactive Tutorial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main tutorial container -->
+    <div class="tutorial-container">
+        
+        <!-- Header -->
+        <header class="tutorial-header">
+            <h1>🚀 Learn Flexbox by Building</h1>
+            <p class="subtitle">Build your first website while learning CSS Flexbox step by step</p>
+        </header>
+
+        <!-- Welcome Section -->
+        <section class="lesson-section">
+            <div class="lesson-box">
+                <h2>👋 Welcome to Your Flexbox Journey!</h2>
+                <p>Hi there! Ready to build your very first website? You're about to learn <strong>Flexbox</strong> - one of the most powerful tools for creating beautiful web layouts.</p>
+                
+                <div class="highlight-box">
+                    <h3>What is Flexbox? 🤔</h3>
+                    <p>Think of Flexbox like organizing items on a shelf. You can:</p>
+                    <ul>
+                        <li>Line them up in a row or stack them in a column</li>
+                        <li>Space them out evenly</li>
+                        <li>Center them perfectly</li>
+                        <li>Make them flexible (that's why it's called "Flex"!)</li>
+                    </ul>
+                </div>
+
+                <p><strong>The best part?</strong> This entire tutorial is built using Flexbox! Every section you see uses the concepts you'll learn.</p>
+            </div>
+        </section>
+
+        <!-- Live Demo Preview Section -->
+        <section class="lesson-section">
+            <div class="lesson-box" style="background: linear-gradient(135deg, #00b894, #00cec9); color: white; text-align: center;">
+                <h2 style="color: white; border-bottom: 3px solid rgba(255,255,255,0.3);">🎯 See What You'll Build: Live Demo Website</h2>
+                
+                <p style="font-size: 1.2em; margin-bottom: 30px;">Before you start learning, see the finished result! This is exactly what you'll build during the tutorial - same layouts, same techniques, just polished and complete.</p>
+                
+                <!-- Demo Preview Image/Card -->
+                <div style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border-radius: 20px; padding: 30px; margin: 30px 0; border: 1px solid rgba(255,255,255,0.2);">
+                    <div style="background: white; border-radius: 15px; padding: 20px; color: #2c3e50; box-shadow: 0 20px 40px rgba(0,0,0,0.1);">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding-bottom: 15px; border-bottom: 2px solid #f1f2f6;">
+                            <div style="font-weight: bold; color: #3498db; font-size: 1.1em;">🏠 My Website</div>
+                            <div style="display: flex; gap: 20px; font-size: 0.9em;">
+                                <span>Home</span>
+                                <span>About</span>
+                                <span>Blog</span>
+                                <span>Contact</span>
+                            </div>
+                        </div>
+                        
+                        <div style="background: linear-gradient(135deg, #667eea, #764ba2); color: white; padding: 30px; border-radius: 10px; margin-bottom: 20px;">
+                            <h3 style="margin: 0 0 10px 0; color: white;">Building Beautiful Websites with Flexbox</h3>
+                            <p style="margin: 0; opacity: 0.9; font-size: 0.9em;">Professional web design made simple</p>
+                        </div>
+                        
+                        <div style="display: flex; gap: 15px; margin-bottom: 20px;">
+                            <div style="flex: 2; background: #f8f9fa; height: 60px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 0.8em; color: #666;">Main Content Area</div>
+                            <div style="flex: 1; background: #e8f4fd; height: 60px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 0.8em; color: #666;">Sidebar</div>
+                        </div>
+                        
+                        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                            <div style="flex: 1; min-width: 120px; background: #74b9ff; height: 40px; border-radius: 6px;"></div>
+                            <div style="flex: 1; min-width: 120px; background: #fd79a8; height: 40px; border-radius: 6px;"></div>
+                            <div style="flex: 1; min-width: 120px; background: #fdcb6e; height: 40px; border-radius: 6px;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Call to Action to View Demo -->
+                <div style="margin: 30px 0;">
+                    <a href="demo.html" target="_blank" style="background: white; color: #00b894; padding: 20px 40px; text-decoration: none; border-radius: 30px; font-weight: bold; font-size: 1.2em; display: inline-block; box-shadow: 0 10px 30px rgba(0,0,0,0.2); transition: all 0.3s ease; margin-right: 20px;" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 15px 35px rgba(0,0,0,0.25)'" onmouseout="this.style.transform='translateY(0px)'; this.style.boxShadow='0 10px 30px rgba(0,0,0,0.2)'">
+                        🎯 See Your Finished Website →
+                    </a>
+                    <p style="font-size: 0.9em; margin-top: 15px; opacity: 0.9;">↑ Click to see the finished result of what you'll build!</p>
+                </div>
+
+                <!-- What They'll Learn -->
+                <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 10px; margin-top: 30px;">
+                    <h3 style="color: white; margin-top: 0; margin-bottom: 20px;">🎓 What You'll Master in This Tutorial</h3>
+                    <div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: center;">
+                        <div style="background: rgba(255,255,255,0.1); padding: 12px 20px; border-radius: 20px; font-size: 0.9em;">✅ Navigation Bars</div>
+                        <div style="background: rgba(255,255,255,0.1); padding: 12px 20px; border-radius: 20px; font-size: 0.9em;">✅ Perfect Centering</div>
+                        <div style="background: rgba(255,255,255,0.1); padding: 12px 20px; border-radius: 20px; font-size: 0.9em;">✅ Responsive Cards</div>
+                        <div style="background: rgba(255,255,255,0.1); padding: 12px 20px; border-radius: 20px; font-size: 0.9em;">✅ Multi-Column Layouts</div>
+                        <div style="background: rgba(255,255,255,0.1); padding: 12px 20px; border-radius: 20px; font-size: 0.9em;">✅ Mobile-First Design</div>
+                    </div>
+                </div>
+
+                <!-- How It Works -->
+                <div style="margin-top: 25px;">
+                    <h3 style="color: white;">🚀 How This Tutorial Works</h3>
+                    <div style="display: flex; justify-content: space-around; flex-wrap: wrap; gap: 20px; margin-top: 20px;">
+                        <div style="text-align: center; max-width: 150px;">
+                            <div style="background: rgba(255,255,255,0.2); width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 10px; font-size: 1.5em;">👀</div>
+                            <p style="font-size: 0.9em; margin: 0;"><strong>See</strong><br/>Live examples</p>
+                        </div>
+                        <div style="text-align: center; max-width: 150px;">
+                            <div style="background: rgba(255,255,255,0.2); width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 10px; font-size: 1.5em;">💻</div>
+                            <p style="font-size: 0.9em; margin: 0;"><strong>Type</strong><br/>No copy-paste</p>
+                        </div>
+                        <div style="text-align: center; max-width: 150px;">
+                            <div style="background: rgba(255,255,255,0.2); width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 10px; font-size: 1.5em;">🏗️</div>
+                            <p style="font-size: 0.9em; margin: 0;"><strong>Build</strong><br/>Real websites</p>
+                        </div>
+                        <div style="text-align: center; max-width: 150px;">
+                            <div style="background: rgba(255,255,255,0.2); width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 10px; font-size: 1.5em;">🎉</div>
+                            <p style="font-size: 0.9em; margin: 0;"><strong>Master</strong><br/>Flexbox forever</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 30px; padding: 20px; background: rgba(255,255,255,0.1); border-radius: 10px;">
+                    <p style="font-size: 1.1em; margin: 0;"><strong>🎯 Ready to start building?</strong> Every lesson teaches you the techniques needed to create this exact website!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Complete Setup Lesson -->
+        <section class="lesson-section">
+            <div class="lesson-box">
+                <h2>🛠 Setup: Creating Your Complete CSS Foundation</h2>
+                
+                <p>Before we dive into Flexbox, let's set up the complete CSS foundation that will make your website look professional. You'll need every line of this code!</p>
+                
+                <div class="concept-intro">
+                    <h3>Complete CSS Setup 🎨</h3>
+                    <p>This includes fonts, colors, reset styles, and base layout styles. Copy this exactly - it's the foundation for everything we'll build!</p>
+                </div>
+
+                <!-- Complete CSS Setup -->
+                <div class="code-example">
+                    <h4>Complete CSS File (style.css):</h4>
+                    <div class="code-block">
+                        <pre>/* CSS Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: #f8f9fa;
+}
+
+/* Container for all content */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Typography */
+h1 {
+    color: #2c3e50;
+    font-size: 2.2em;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #2c3e50;
+    font-size: 1.8em;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #34495e;
+    font-size: 1.4em;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* Links */
+a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Basic card styling */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}</pre>
+                    </div>
+                </div>
+
+                <div class="try-it-section">
+                    <h3>🛠 Now You Try!</h3>
+                    <p>Create your project files:</p>
+                    <ol>
+                        <li>Create a new folder called "my-flexbox-website"</li>
+                        <li>Create an HTML file called "index.html"</li>
+                        <li>Create a CSS file called "style.css"</li>
+                        <li>Copy the CSS code above into your style.css file</li>
+                        <li>We'll add the HTML in the next lesson!</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- First Lesson -->
+        <section class="lesson-section">
+            <div class="lesson-box">
+                <h2>📚 Lesson 1: Your First Flexbox Container</h2>
+                
+                <p>Now let's create your first HTML page and add the magic Flexbox code!</p>
+                
+                <div class="concept-intro">
+                    <h3>The Magic Command: <code>display: flex;</code></h3>
+                    <p>When you add <code>display: flex;</code> to any HTML element, it becomes a "flex container" and its children become "flex items" that you can arrange beautifully.</p>
+                </div>
+
+                <!-- Complete HTML Structure -->
+                <div class="code-example">
+                    <h4>Complete HTML File (index.html):</h4>
+                    <div class="code-block">
+                        <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;My Flexbox Website&lt;/title&gt;
+    &lt;link rel="stylesheet" href="style.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="container"&gt;
+        &lt;h1&gt;My First Flexbox Website&lt;/h1&gt;
+        
+        &lt;div class="flex-container"&gt;
+            &lt;div class="flex-item"&gt;Item 1&lt;/div&gt;
+            &lt;div class="flex-item"&gt;Item 2&lt;/div&gt;
+            &lt;div class="flex-item"&gt;Item 3&lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                    </div>
+                </div>
+
+                <!-- Add this CSS to your style.css -->
+                <div class="code-example">
+                    <h4>Add this CSS to your style.css file:</h4>
+                    <div class="code-block">
+                        <pre>/* Flexbox Container Styles */
+.flex-container {
+    display: flex; /* This is the magic! */
+    background-color: #f0f8ff;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+    gap: 10px; /* Space between items */
+}
+
+/* Flexbox Item Styles */
+.flex-item {
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 4px;
+    text-align: center;
+    font-weight: bold;
+}</pre>
+                    </div>
+                </div>
+
+                <!-- Complete Code So Far -->
+                <div class="code-example">
+                    <h4>🔍 Your Complete CSS File So Far:</h4>
+                    <div class="code-block">
+                        <pre>/* CSS Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: #f8f9fa;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    color: #2c3e50;
+    font-size: 2.2em;
+    margin-bottom: 20px;
+}
+
+h2 { color: #2c3e50; font-size: 1.8em; margin-bottom: 15px; }
+h3 { color: #34495e; font-size: 1.4em; margin-bottom: 10px; }
+p { margin-bottom: 15px; line-height: 1.6; }
+
+a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+a:hover { text-decoration: underline; }
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+/* NEW: Flexbox Container Styles */
+.flex-container {
+    display: flex;
+    background-color: #f0f8ff;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+    gap: 10px;
+}
+
+.flex-item {
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 4px;
+    text-align: center;
+    font-weight: bold;
+}</pre>
+                    </div>
+                </div>
+
+                <!-- Visual Result -->
+                <div class="visual-result">
+                    <h4>Result:</h4>
+                    <div class="demo-flex-container">
+                        <div class="demo-flex-item">Item 1</div>
+                        <div class="demo-flex-item">Item 2</div>
+                        <div class="demo-flex-item">Item 3</div>
+                    </div>
+                    <p class="result-explanation">🎉 Look! The items automatically lined up in a row! That's Flexbox working its magic.</p>
+                </div>
+
+                <!-- Now You Try Section -->
+                <div class="try-it-section">
+                    <h3>🛠 Now You Try!</h3>
+                    <p><strong>Challenge:</strong> Add a navigation section to your HTML file!</p>
+                    
+                    <div class="try-it-area">
+                        <div class="try-it-instructions">
+                            <h4>Step 1: Add this HTML to your index.html (after the h1):</h4>
+                            <div style="background: rgba(255,255,255,0.1); padding: 15px; border-radius: 8px; margin: 10px 0; font-family: monospace; font-size: 0.9em;">
+                                &lt;nav class="navigation"&gt;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="nav-item"&gt;Home&lt;/div&gt;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="nav-item"&gt;About&lt;/div&gt;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="nav-item"&gt;Services&lt;/div&gt;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="nav-item"&gt;Contact&lt;/div&gt;<br>
+                                &lt;/nav&gt;
+                            </div>
+                            
+                            <h4>Step 2: Add this CSS to your style.css:</h4>
+                            <div style="background: rgba(255,255,255,0.1); padding: 15px; border-radius: 8px; margin: 10px 0; font-family: monospace; font-size: 0.9em;">
+                                .navigation {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;display: flex;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;background: white;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;padding: 15px;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;border-radius: 8px;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;box-shadow: 0 2px 10px rgba(0,0,0,0.1);<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;gap: 20px;<br>
+                                }<br><br>
+                                .nav-item {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;padding: 10px 20px;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;background: #3498db;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;color: white;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;border-radius: 5px;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;cursor: pointer;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;transition: background 0.3s;<br>
+                                }<br><br>
+                                .nav-item:hover {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;background: #2980b9;<br>
+                                }
+                            </div>
+                            
+                            <p><strong>Save your files and open index.html in your browser!</strong> You should see your first Flexbox navigation bar! 🎉</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Understanding Axes -->
+        <section class="lesson-section">
+            <div class="lesson-box">
+                <h2>📐 Lesson 2: Controlling Direction with flex-direction</h2>
+                
+                <div class="concept-intro">
+                    <h3>The Main Axis Concept</h3>
+                    <p>Every flex container has a <strong>main axis</strong> - think of it as the primary direction your items flow. By default, it goes left to right (in a row), but you can change this!</p>
+                </div>
+
+                <div class="axis-demo">
+                    <h4>Default Main Axis (Row):</h4>
+                    <div class="axis-visual">
+                        <div class="axis-container row-demo">
+                            <div class="axis-item">1</div>
+                            <div class="axis-item">2</div>
+                            <div class="axis-item">3</div>
+                        </div>
+                        <div class="axis-arrow">→ Main Axis (left to right)</div>
+                    </div>
+                </div>
+
+                <!-- Complete CSS for Direction Control -->
+                <div class="code-example">
+                    <h4>Add Direction Control CSS to your style.css:</h4>
+                    <div class="code-block">
+                        <pre>/* Flex Direction Examples */
+.flex-row {
+    display: flex;
+    flex-direction: row; /* Default - left to right */
+    background: #e8f4fd;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 15px 0;
+    gap: 10px;
+}
+
+.flex-column {
+    display: flex;
+    flex-direction: column; /* Top to bottom */
+    background: #fff5f5;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 15px 0;
+    gap: 10px;
+    width: 200px; /* Limit width to see effect */
+}
+
+.demo-item {
+    background: #3498db;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 4px;
+    text-align: center;
+    font-weight: bold;
+}</pre>
+                    </div>
+                </div>
+
+                <!-- Complete HTML Example -->
+                <div class="code-example">
+                    <h4>Add this HTML to test directions (after your navigation):</h4>
+                    <div class="code-block">
+                        <pre>&lt;section class="demo-section"&gt;
+    &lt;h2&gt;Row Direction (Default)&lt;/h2&gt;
+    &lt;div class="flex-row"&gt;
+        &lt;div class="demo-item"&gt;First&lt;/div&gt;
+        &lt;div class="demo-item"&gt;Second&lt;/div&gt;
+        &lt;div class="demo-item"&gt;Third&lt;/div&gt;
+    &lt;/div&gt;
+    
+    &lt;h2&gt;Column Direction&lt;/h2&gt;
+    &lt;div class="flex-column"&gt;
+        &lt;div class="demo-item"&gt;First&lt;/div&gt;
+        &lt;div class="demo-item"&gt;Second&lt;/div&gt;
+        &lt;div class="demo-item"&gt;Third&lt;/div&gt;
+    &lt;/div&gt;
+&lt;/section&gt;</pre>
+                    </div>
+                </div>
+
+                <div class="axis-demo">
+                    <h4>Main Axis as Column:</h4>
+                    <div class="axis-visual">
+                        <div class="axis-container column-demo">
+                            <div class="axis-item">1</div>
+                            <div class="axis-item">2</div>
+                            <div class="axis-item">3</div>
+                        </div>
+                        <div class="axis-arrow vertical">↓ Main Axis (top to bottom)</div>
+                    </div>
+                </div>
+
+                <!-- Complete Code So Far -->
+                <div class="code-example">
+                    <h4>🔍 Your Complete HTML File So Far:</h4>
+                    <div class="code-block">
+                        <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;My Flexbox Website&lt;/title&gt;
+    &lt;link rel="stylesheet" href="style.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="container"&gt;
+        &lt;h1&gt;My First Flexbox Website&lt;/h1&gt;
+        
+        &lt;nav class="navigation"&gt;
+            &lt;div class="nav-item"&gt;Home&lt;/div&gt;
+            &lt;div class="nav-item"&gt;About&lt;/div&gt;
+            &lt;div class="nav-item"&gt;Services&lt;/div&gt;
+            &lt;div class="nav-item"&gt;Contact&lt;/div&gt;
+        &lt;/nav&gt;
+        
+        &lt;div class="flex-container"&gt;
+            &lt;div class="flex-item"&gt;Item 1&lt;/div&gt;
+            &lt;div class="flex-item"&gt;Item 2&lt;/div&gt;
+            &lt;div class="flex-item"&gt;Item 3&lt;/div&gt;
+        &lt;/div&gt;
+        
+        &lt;section class="demo-section"&gt;
+            &lt;h2&gt;Row Direction (Default)&lt;/h2&gt;
+            &lt;div class="flex-row"&gt;
+                &lt;div class="demo-item"&gt;First&lt;/div&gt;
+                &lt;div class="demo-item"&gt;Second&lt;/div&gt;
+                &lt;div class="demo-item"&gt;Third&lt;/div&gt;
+            &lt;/div&gt;
+            
+            &lt;h2&gt;Column Direction&lt;/h2&gt;
+            &lt;div class="flex-column"&gt;
+                &lt;div class="demo-item"&gt;First&lt;/div&gt;
+                &lt;div class="demo-item"&gt;Second&lt;/div&gt;
+                &lt;div class="demo-item"&gt;Third&lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/section&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                    </div>
+                </div>
+
+                <!-- Now You Try Section -->
+                <div class="try-it-section">
+                    <h3>🛠 Now You Try!</h3>
+                    <p><strong>Experiment with your navigation:</strong></p>
+                    
+                    <div class="try-it-area">
+                        <div class="try-it-instructions">
+                            <h4>Challenge: Create a vertical navigation</h4>
+                            <p>1. In your CSS, temporarily change your navigation from:</p>
+                            <div style="background: rgba(255,255,255,0.1); padding: 10px; border-radius: 5px; margin: 10px 0; font-family: monospace;">
+                                .navigation { display: flex; }
+                            </div>
+                            <p>2. To:</p>
+                            <div style="background: rgba(255,255,255,0.1); padding: 10px; border-radius: 5px; margin: 10px 0; font-family: monospace;">
+                                .navigation { display: flex; flex-direction: column; width: 200px; }
+                            </div>
+                            <p>3. Save and refresh your browser - watch your navigation become vertical!</p>
+                            <p>4. Change it back to <code>flex-direction: row;</code> when done</p>
+                            
+                            <p><strong>🎉 You just learned how to control the direction of any flex container!</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Navigation to Next Page -->
+        <section class="lesson-section">
+            <div class="lesson-box navigation-box">
+                <h2>🎯 Ready for More?</h2>
+                <p>Great job! You've learned the foundation of Flexbox. Now let's build a real homepage with navigation, content areas, and sidebars - all using Flexbox!</p>
+                
+                <div class="next-lesson-nav">
+                    <a href="home.html" class="next-button">Continue to Build the Homepage →</a>
+                </div>
+
+                <div class="progress-indicator">
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 20%;"></div>
+                    </div>
+                    <p>Progress: 20% Complete</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="tutorial-footer">
+            <p>💡 Remember: This entire page is built with Flexbox! Look around and see the concepts in action.</p>
+        </footer>
+    </div>
+</body>
+</html>
