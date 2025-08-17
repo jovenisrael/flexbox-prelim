@@ -4,10 +4,10 @@ A comprehensive, beginner-friendly web development tutorial that teaches CSS Fle
 
 ## 🎯 What Students Build
 
-Students create a complete 3-page website that showcases every major Flexbox concept:
+Students create a focused, professional website that showcases every major Flexbox concept:
 
 1. **Tutorial Pages** (`index.html`) - Interactive lessons with live examples
-2. **Homepage** (`home.html`) - Navigation, two-column layouts, perfect alignment
+2. **Homepage** (`homepage.html`) - Navigation, two-column layouts, perfect alignment
 3. **Blog Page** (`blog.html`) - Responsive card grids that adapt to any screen
 4. **Demo Website** (`demo.html`) - Finished result of what students build
 
@@ -48,7 +48,9 @@ flexlayout/
 ├── home.html           # Homepage tutorial (Lessons 3-5) 
 ├── blog.html           # Blog tutorial (Lessons 6-8)
 ├── recap.html          # Complete reference & final challenge
-├── demo.html           # Professional demo website
+├── demo.html           # Demo landing page
+├── demo-home.html      # Completed home page example
+├── demo-blog.html      # Blog page example
 ├── style.css           # Tutorial styling
 ├── demo-style.css      # Demo website styling
 └── README.md           # This file
